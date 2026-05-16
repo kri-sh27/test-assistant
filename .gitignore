@@ -1,0 +1,32 @@
+# Virtual environment paths
+.venv/
+venv/
+ENV/
+env/
+
+# Credentials and private environment configurations
+.env
+.env.*
+secrets.toml
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Integrated Development Environment settings
+.vscode/
+.idea/
+
+# Operating system metadata files
+.DS_Store
+Thumbs.db
+
+# Streamlit specific operational files
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# uv and package installer caching directories
+.uv/
